@@ -1,0 +1,38 @@
+# Core dependencies
+langchain==0.1.0
+langchain-community==0.0.10
+langchain-huggingface==0.0.1
+sentence-transformers==2.2.2
+transformers==4.36.0
+
+# Vector database
+psycopg2-binary>=2.9.10
+pgvector==0.2.4
+
+# Graph database
+neo4j==5.15.0
+
+# PDF processing
+pypdf==3.17.4
+pdfplumber==0.10.3
+
+# Web search
+tavily-python==0.3.3
+requests==2.31.0
+
+# LLM
+openai==1.6.1
+anthropic==0.8.1
+
+# UI
+streamlit==1.29.0
+plotly==5.18.0
+pandas==2.1.4
+
+# Utilities
+python-dotenv==1.0.0
+numpy==1.26.2
+scikit-learn==1.3.2
+tiktoken==0.5.2
+pydantic==2.5.3
+# somthing all pages added
